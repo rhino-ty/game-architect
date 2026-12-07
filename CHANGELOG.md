@@ -9,6 +9,8 @@ and the version in `SKILL.md` (`metadata.version`) follows [Semantic Versioning]
 First versioned release. Earlier history is in the git log.
 
 ### Added
+
+- `.claude-plugin/plugin.json`, so the skill installs as a Claude Code plugin from the `rhino-ty/skills` marketplace.
 - `metadata.version` and `license` in the `SKILL.md` frontmatter.
 - "When to use" section in `SKILL.md` with the full 8-language trigger list.
 - Partial review record (2026-12) in `ref/data-freshness.md`, listing which facts were re-checked and which were not.

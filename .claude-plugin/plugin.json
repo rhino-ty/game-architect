@@ -1,0 +1,21 @@
+{
+  "name": "game-architect",
+  "version": "1.0.0",
+  "description": "End-to-end indie game design: system mechanics, numeric balancing, GDD, narrative, audio, marketing and post-launch ops.",
+  "author": {
+    "name": "Taeyeon Yoon",
+    "url": "https://github.com/rhino-ty"
+  },
+  "homepage": "https://github.com/rhino-ty/game-architect",
+  "repository": "https://github.com/rhino-ty/game-architect",
+  "license": "MIT",
+  "keywords": [
+    "game-design",
+    "gdd",
+    "balancing",
+    "indie"
+  ],
+  "skills": [
+    "./"
+  ]
+}

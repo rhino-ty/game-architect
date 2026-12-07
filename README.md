@@ -57,6 +57,13 @@ npx skills add rhino-ty/game-architect -g   # all projects (~/.claude/skills)
 npx skills add rhino-ty/game-architect      # this project only (.claude/skills)
 ```
 
+Or as a Claude Code plugin, from the [rhino-ty/skills](https://github.com/rhino-ty/skills) marketplace:
+
+```
+/plugin marketplace add rhino-ty/skills
+/plugin install game-architect@rhino-ty
+```
+
 ## Usage Examples
 
 Triggers in 8 languages (EN / KO / JA / ZH / ES / FR / DE / IT). Sample prompts:
