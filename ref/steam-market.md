@@ -136,7 +136,10 @@ Steam 평가: 압도적 긍정적 (97%)
 해상도/FPS 목표: 1280×720 / 30fps (독 모드 60fps)
 최적화 핵심:     드로우콜 최소화, 텍스처 압축 (ASTC)
 인증 비용:       초기 개발자 등록 + 게임 심사 (주 단위)
-권장 엔진:       Godot 4 (Switch 지원), Unity (Switch 인증 있음)
+권장 엔진:       Unity (Switch 빌드 지원, 닌텐도 개발자 승인 필요)
+                 Godot 4는 공식 Switch export 없음 → 서드파티 포팅 (W4 Games 등) 경유
+                 (2026-12 W4가 포팅 기술을 Godot Foundation에 기증. 승인된 콘솔 개발자에게
+                  무료 제공 예정이나 Switch 지원은 아직 개발 중. Last verified: 2026-12)
 시장 특성:       일본 유저 비율 높음, 캐주얼 친화
 ```
 

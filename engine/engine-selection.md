@@ -51,7 +51,9 @@
 
 약점:
   ✗ 에셋 스토어 생태계가 Unity보다 작음
-  ✗ 콘솔 공식 포팅 절차가 Unity보다 복잡
+  ✗ 공식 콘솔 export 없음 → 서드파티 포팅 (W4 Games 등) 경유, Unity보다 복잡
+    (2026-12 W4 포팅 기술이 Godot Foundation에 기증됨. 승인 개발자 대상 무료화는
+     2027 중 순차 진행 예정. Last verified: 2026-12, godotengine.org/consoles)
   ✗ 3D는 Unity/Unreal 대비 성숙도 낮음
   ✗ 모바일 최적화 도구 제한적
 
