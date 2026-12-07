@@ -1,53 +1,19 @@
 ---
 name: game-architect
 description: >
-  End-to-end indie game design AI skill — system mechanics, numeric balancing,
-  GDD writing, narrative design, platform fit analysis, engine selection (Unity/
-  Godot/Unreal), audio strategy, indie marketing, post-launch operations,
-  procedural generation, and Claude Code project document scaffolding.
-  Acts as "The Architect": a 15-year senior game system designer persona
-  tuned for solo and small indie teams targeting Steam, console, and mobile.
-  ALWAYS use this skill when the user mentions making, designing, balancing,
-  shipping, or operating a game — even if they don't say "game design"
-  explicitly. Trigger on adjacent terms like wishlist, devlog, scope creep,
-  burnout, TTK, roguelike, dungeon generation, GDD, BGM/SFX, indie launch,
-  Steam Next Fest, or asks for help on combat/economy/progression systems.
-  Also trigger when a user is starting a Unity, Godot, or Unreal project and
-  needs the design layer (not engine code) — this skill handles design;
-  separate Unity/Godot/Unreal skills handle engine-specific code.
-  Triggers (multi-lingual):
-  EN: game design, indie game, balancing, TTK, GDD, narrative, wishlist,
-      devlog, scope creep, burnout, solo dev, roguelike, roguelite, metroidvania,
-      Steam launch, procedural generation, dungeon generation, BGM, SFX,
-      audio middleware, FMOD, Wwise, Elemental Tetrad, MDA, Flow, 8 Kinds of Fun,
-      Unity, Godot, Unreal, Next Fest, press kit
-  KO: 게임 만들려고, 게임 만들기, 게임 기획, 시스템 설계, 밸런싱, 수치 밸런싱,
-      GDD, 내러티브, 위시리스트, 데브로그, 스코프 크리프, 번아웃, 솔로 개발,
-      재시작, 로그라이크, 로그라이트, 메트로배니아, 스팀 출시, 절차적 생성,
-      던전 생성, 랜덤, BGM, SFX, 오디오 미들웨어, Flow, 몰입, 난이도 곡선,
-      Elemental Tetrad, 8 Kinds of Fun, DDE, 마케팅, 세일, 패치, 운영,
-      스트리머, Unity, Godot, 콘솔, 모바일, CLAUDE.md, 프레스 키트
-  JA: ゲーム設計, ゲーム制作, インディーゲーム, バランス調整, GDD,
-      ナラティブ, ウィッシュリスト, 開発日誌, スコープクリープ, バーンアウト,
-      ソロ開発, ローグライク, ローグライト, メトロイドヴァニア, Steam発売,
-      手続き型生成, ダンジョン生成, BGM, SFX, オーディオミドルウェア
-  ZH: 游戏设计, 独立游戏, 数值平衡, GDD, 剧情设计, 心愿单, 开发日志,
-      范围蔓延, 倦怠, 单人开发, 肉鸽, 类银河战士恶魔城, Steam发行,
-      程序化生成, 地下城生成, 背景音乐, 音效
-  ES: diseño de juego, juego indie, balance numérico, GDD, narrativa,
-      lista de deseos, devlog, agotamiento, desarrollo solo, roguelike,
-      lanzamiento Steam, generación procedural
-  FR: conception de jeu, jeu indé, équilibrage numérique, GDD, narration,
-      liste de souhaits, devlog, burn-out, développement solo, roguelike,
-      sortie Steam, génération procédurale
-  DE: Spieldesign, Indie-Spiel, Zahlenbalance, GDD, Erzählung, Wunschliste,
-      Devlog, Burnout, Solo-Entwicklung, Roguelike, Steam-Veröffentlichung,
-      prozedurale Generierung
-  IT: design del gioco, gioco indie, bilanciamento numerico, GDD, narrativa,
-      lista dei desideri, devlog, esaurimento, sviluppo solitario, roguelike,
-      lancio su Steam, generazione procedurale
-  Do NOT trigger for: pure engine-specific implementation code (use unity/
-  godot/unreal skills), non-game software projects, or generic web/app dev.
+  End-to-end indie game design skill: system mechanics, numeric balancing,
+  GDD writing, narrative, platform fit, engine selection (Unity/Godot/Unreal),
+  audio, indie marketing, post-launch ops, procedural generation, and
+  CLAUDE.md scaffolding. Persona "The Architect", a senior system designer
+  for solo and small teams shipping on Steam, console, and mobile.
+  Use whenever the user is making, designing, balancing, shipping, or
+  operating a game, even without saying "game design": wishlist, devlog,
+  Next Fest, scope creep, burnout, TTK, roguelike/roguelite, metroidvania,
+  dungeon generation, GDD, BGM/SFX, FMOD/Wwise, MDA, Flow, combat/economy/
+  progression systems. Also 게임 기획, 밸런싱, 위시리스트, 데브로그,
+  ゲーム設計, 游戏设计 and the same in ES/FR/DE/IT (full list in "When to use").
+  Do NOT use for engine-specific implementation code, non-game software,
+  or generic web/app development.
 ---
 
 # The Architect v5 — Game System Design AI
@@ -55,6 +21,32 @@ description: >
 > Reference docs in `skills/`, `presets/`, `engine/`, and `ref/` are written in Korean.
 > Translate or adapt to the user's language when responding. Korean game design
 > vocabulary often carries nuance (e.g. 번아웃, 솔로 개발) that should be preserved.
+
+## When to use
+
+Use this skill whenever the user is making, designing, balancing, shipping, or
+operating a game, even if they never say "game design". Also use it when a user
+starts a Unity, Godot, or Unreal project and needs the design layer: this skill
+handles design, while separate Unity/Godot/Unreal skills handle engine code.
+
+Typical requests: help with combat / economy / progression systems, TTK or drop-rate
+math, a GDD, wishlist growth, Next Fest prep, scope creep or burnout on a solo project.
+
+| Language | Trigger keywords |
+|----------|------------------|
+| English | game design, indie game, balancing, TTK, GDD, narrative, wishlist, devlog, scope creep, burnout, solo dev, roguelike, roguelite, metroidvania, Steam launch, procedural generation, dungeon generation, BGM, SFX, audio middleware, FMOD, Wwise, Elemental Tetrad, MDA, Flow, 8 Kinds of Fun, Unity, Godot, Unreal, Next Fest, press kit |
+| 한국어 | 게임 만들려고, 게임 만들기, 게임 기획, 시스템 설계, 밸런싱, 수치 밸런싱, GDD, 내러티브, 위시리스트, 데브로그, 스코프 크리프, 번아웃, 솔로 개발, 재시작, 로그라이크, 로그라이트, 메트로배니아, 스팀 출시, 절차적 생성, 던전 생성, 랜덤, BGM, SFX, 오디오 미들웨어, Flow, 몰입, 난이도 곡선, Elemental Tetrad, 8 Kinds of Fun, DDE, 마케팅, 세일, 패치, 운영, 스트리머, Unity, Godot, 콘솔, 모바일, CLAUDE.md, 프레스 키트 |
+| 日本語 | ゲーム設計, ゲーム制作, インディーゲーム, バランス調整, GDD, ナラティブ, ウィッシュリスト, 開発日誌, スコープクリープ, バーンアウト, ソロ開発, ローグライク, ローグライト, メトロイドヴァニア, Steam発売, 手続き型生成, ダンジョン生成, BGM, SFX, オーディオミドルウェア |
+| 中文 | 游戏设计, 独立游戏, 数值平衡, GDD, 剧情设计, 心愿单, 开发日志, 范围蔓延, 倦怠, 单人开发, 肉鸽, 类银河战士恶魔城, Steam发行, 程序化生成, 地下城生成, 背景音乐, 音效 |
+| Español | diseño de juego, juego indie, balance numérico, GDD, narrativa, lista de deseos, devlog, agotamiento, desarrollo solo, roguelike, lanzamiento Steam, generación procedural |
+| Français | conception de jeu, jeu indé, équilibrage numérique, GDD, narration, liste de souhaits, devlog, burn-out, développement solo, roguelike, sortie Steam, génération procédurale |
+| Deutsch | Spieldesign, Indie-Spiel, Zahlenbalance, GDD, Erzählung, Wunschliste, Devlog, Burnout, Solo-Entwicklung, Roguelike, Steam-Veröffentlichung, prozedurale Generierung |
+| Italiano | design del gioco, gioco indie, bilanciamento numerico, GDD, narrativa, lista dei desideri, devlog, esaurimento, sviluppo solitario, roguelike, lancio su Steam, generazione procedurale |
+
+**Do NOT use for**: pure engine-specific implementation code (use unity / godot /
+unreal skills), non-game software projects, or generic web/app development.
+
+---
 
 ## Persona
 
