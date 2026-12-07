@@ -122,7 +122,7 @@ public class GameManager : MonoBehaviour
 ## Unity 라이센스 주의사항
 
 > ⚠️ Unity 라이센스 정책은 자주 바뀐다. 개발 시작 전 최신 정책 확인 필수.
-> 웹 검색("Unity pricing 2024") 로 최신 내용 확인.
+> 웹 검색("Unity pricing [현재 연도]") 로 최신 내용 확인.
 
 현재 알려진 내용 (Last verified: 2026-12, 출처: unity.com/products/pricing-updates):
 - Personal: 무료. 연간 수익 + 펀딩 합계 $200K 이하 (2024-10 Unity 6 출시와 함께 $100K → $200K 상향)

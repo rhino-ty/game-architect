@@ -1,13 +1,13 @@
 <!-- DATA_FRESHNESS -->
 > 🟠 **데이터 갱신 필요 항목 포함 — 연 1회 확인**
 > 갱신 대상: 모바일 게임 시장 규모, 장르별 ARPU·리텐션 벤치마크
-> 확인 방법: 웹 검색('mobile game market size 2025') 또는 Newzoo, Sensor Tower 보고서
+> 확인 방법: 웹 검색('mobile game market size [현재 연도]') 또는 Newzoo, Sensor Tower 보고서
 > 전체 갱신 현황: `ref/data-freshness.md` 참조
 
 # Ref: 모바일 게임 시장 데이터 & 분석 프레임
 
 > ⚠️ 이 파일의 시장 수치는 2024년 기준 추정치.
-> 최신 데이터가 필요하면 웹 검색("모바일 게임 시장 규모 2025") 병행 사용.
+> 최신 데이터가 필요하면 웹 검색("모바일 게임 시장 규모 [현재 연도]") 병행 사용.
 
 ---
 
