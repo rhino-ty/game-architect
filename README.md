@@ -53,7 +53,8 @@ Action Adventure / Narrative RPG / Roguelike / Metroidvania / Text RPG · Visual
 ## Install
 
 ```bash
-npx skills add rhino-ty/game-architect
+npx skills add rhino-ty/game-architect -g   # all projects (~/.claude/skills)
+npx skills add rhino-ty/game-architect      # this project only (.claude/skills)
 ```
 
 ## Usage Examples
