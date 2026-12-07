@@ -1,7 +1,7 @@
 {
   "name": "game-architect",
-  "version": "1.1.0",
-  "description": "End-to-end indie game design: system mechanics, numeric balancing, GDD, narrative, audio, marketing and post-launch ops.",
+  "version": "2.0.0",
+  "description": "Game design for solo and small indie teams: scope to ship, exact balancing calculators (TTK, gacha pity, enhancement, retention), and dated Steam, engine and legal facts.",
   "author": {
     "name": "Taeyeon Yoon",
     "url": "https://github.com/rhino-ty"
@@ -11,9 +11,10 @@
   "license": "MIT",
   "keywords": [
     "game-design",
-    "gdd",
     "balancing",
-    "indie"
+    "gacha",
+    "indie",
+    "steam"
   ],
   "skills": [
     "./"

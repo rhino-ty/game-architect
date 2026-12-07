@@ -4,6 +4,31 @@ All notable changes to this skill are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and the version in `SKILL.md` (`metadata.version`) follows [Semantic Versioning](https://semver.org/).
 
+## [2.0.0] - 2026-12-07
+
+Measured, not guessed: 14 eval cases (10 realistic requests, 4 held out from the redesign), each run with and without the skill. With Claude Sonnet 5.5, v1.1.0 scored 0.90 with the skill and gained +0.03 over no skill; v2.0.0 scores 0.96 and gains +0.09. Haiku rarely loads either version, so its runs say little.
+
+### Added
+
+- `scripts/`: exact, standard-library balancing calculators with unit tests (`python3 -m unittest discover -s scripts`). `ttk.py` (TTK across levels with compound or linear growth, the growth that keeps or reaches a target TTK), `gacha.py` (exact pull distribution with hard/soft pity, 50/50 featured with guarantee, cost, chance within a budget), `enhance.py` (expected tries and cost with level drops and item destruction, solved as a Markov chain), `retention.py` (power-law retention from two days, LTV).
+- `ref/facts.md`: one table of dated facts with source and last-checked date: Next Fest once per game and the cancelled February 2027 edition, Steam revenue share, Unity Personal US$200K cap, Godot console porting after W4's 2026-12-04 donation, Korea's probability-item disclosure law (since 2024-03-22), FMOD/Wwise free tiers.
+- `SKILL.md` rules the evals showed the model needs: size the plan to real hours and name the cuts; never do balancing arithmetic by hand; check that an event the user implies exists on that date; treat a restart or engine switch as the restart loop until a concrete blocker is named.
+
+### Changed
+
+- `SKILL.md` is rules plus a short file table (5.8 KB → 5.2 KB); the description now names balancing terms (gacha, pity, 천장, 강화 확률), so numeric questions load the skill.
+- Reference material shrank from about 190 KB to about 90 KB.
+
+### Removed
+
+- General design knowledge a current model already has, which did not change answers in the evals: `ref/design-frameworks.md`, `skills/system-mechanics.md`, `skills/gdd-structure.md`, `skills/persona-test.md`, `skills/narrative-design.md`, `skills/audio-design.md`, `skills/game-juice-launch.md`, `skills/procedural-generation.md`, `skills/post-launch-ops.md`, `ref/dev-tools.md`, `ref/market-analysis.md`, `ref/steam-market.md`.
+- `skills/numeric-simulation.md` and `ref/game-formulas.md` (replaced by `scripts/`; the old text stated "expected pulls = 1/p", which is wrong once a pity exists).
+- `ref/data-freshness.md` (replaced by `ref/facts.md`), `engine/unity-skill-stub.md`, `engine/godot-skill-stub.md` (specs for engine skills that do not exist; engine code is out of scope).
+
+### Known
+
+- A Godot code question still loads the skill, although the description excludes engine code. Answers stayed on task in the evals.
+
 ## [1.1.0] - 2026-12-07
 
 ### Added
