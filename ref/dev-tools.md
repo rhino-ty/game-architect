@@ -138,7 +138,7 @@ Unity 프로젝트 Git 설정:
 
 | 도구 | 가격 | 추천 이유 |
 |------|------|---------|
-| Steamworks | 무료 (게임 등록 $100) | Steam 출시 필수 |
+| Steamworks | 무료 (Steam Direct 앱당 $100, 매출 $1,000 이후 환급. Last verified: 2026-12) | Steam 출시 필수 |
 | itch.io | 무료 (수익 공유 선택) | 데모/프로토타입 배포 |
 | presskit() | 무료 | 프레스 키트 사이트 자동 생성 |
 | Keymailer | 무료 | 스트리머 키 배포 플랫폼 |

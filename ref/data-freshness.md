@@ -8,7 +8,12 @@
 > 웹 도구가 없는 환경이면 사용자에게 최신 수치 확인을 요청한다.
 > 쿼리의 `[현재 연도]` 는 검색하는 시점의 연도로 바꿔 넣는다 (연도를 박아 두면 해가 바뀌는 순간 낡은 결과를 부른다).
 
-마지막 전체 검토일: 2025년 (v7 기준)
+마지막 전체 검토: 2025년 (v7 기준)
+마지막 부분 검토: 2026-12. 이때 다시 확인한 항목은 아래에 `Last verified: 2026-12` 로 표시했다:
+Unity 라이센스, Godot 콘솔 경로, Steam Next Fest 일정, Steam 수수료·Steam Direct 비용,
+FMOD·Wwise 무료 조건, Affinity, GitHub Git LFS 할당량.
+그 밖의 수치(AI 도구 가격·약관, 오디오 구독 가격, 위시리스트 전환율, 모바일 시장 규모·ARPU,
+가격대 벤치마크, 레퍼런스 게임 판매량)는 2025년 검토 값 그대로이며 이번에 재확인하지 않았다.
 
 ---
 
@@ -25,6 +30,7 @@
 ### AI 생성 도구 가격·라이센스
 ```
 위치: ref/dev-tools.md (AI 이미지 생성 섹션), skills/audio-design.md
+상태: 2026-12 부분 검토에서 재확인하지 않음 (2025년 값)
 내용: Midjourney 가격, Suno·Udio 상업 라이센스 조건, Stable Diffusion 정책
 변동 이유: AI 도구 시장 빠르게 재편 중. 상업 허용 여부가 갑자기 바뀜
 갱신 방법:
@@ -57,7 +63,7 @@
 ### Steam 수수료 구조
 ```
 위치: skills/post-launch-ops.md
-현재 수치: 30% (매출 $10M 이하), $10M~$50M 25%, $50M+ 20%
+현재 수치: 30% (게임별 매출 $10M 이하), $10M~$50M 25%, $50M+ 20% (Last verified: 2026-12)
 변동 가능성: 낮음 (Valve는 수수료 구조를 자주 바꾸지 않음)
 갱신 방법: partner.steamgames.com/doc/finance/payments_salesreports
 ```
