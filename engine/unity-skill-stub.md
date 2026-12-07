@@ -119,15 +119,18 @@ public class GameManager : MonoBehaviour
 
 ---
 
-## Unity 라이센스 주의사항 (2024 기준)
+## Unity 라이센스 주의사항
 
-> ⚠️ Unity 라이센스 정책이 변경됐음. 개발 시작 전 최신 정책 확인 필수.
+> ⚠️ Unity 라이센스 정책은 자주 바뀐다. 개발 시작 전 최신 정책 확인 필수.
 > web_search("Unity pricing 2024") 로 최신 내용 확인.
 
-현재 알려진 내용:
-- Personal Plan: 연 수익 $100K 미만 무료 (웹 상 광고 제거)
-- Plus/Pro: 유료
-- 런타임 요금: 2023년 발표 후 철회, 정책 변동 있었음
+현재 알려진 내용 (Last verified: 2026-12, 출처: unity.com/products/pricing-updates):
+- Personal: 무료. 연간 수익 + 펀딩 합계 $200K 이하 (2024-10 Unity 6 출시와 함께 $100K → $200K 상향)
+- Personal 스플래시 화면: Unity 6부터 선택 사항
+- Pro: $200K 초과 시 필수 (좌석당 유료 구독, 로열티 아님)
+- Enterprise: $25M 초과 시 필수
+- Plus: 2023-09 신규 가입 종료, 2024-03 갱신 종료. 지금은 없는 플랜
+- 런타임 요금: 2024-09-12 공식 취소. Unity 6 포함 어떤 버전에도 적용되지 않음
 
 ---
 
