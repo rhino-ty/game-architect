@@ -4,6 +4,12 @@ All notable changes to this skill are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and the version in `SKILL.md` (`metadata.version`) follows [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+
+- Plugin icon (`.claude-plugin/icon.png`, 1024×1024) for the Claude plugin directory listing.
+
 ## [1.0.0] - 2026-12-07
 
 First versioned release. Earlier history is in the git log.
