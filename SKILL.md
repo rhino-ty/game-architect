@@ -14,6 +14,10 @@ description: >
   ゲーム設計, 游戏设计 and the same in ES/FR/DE/IT (full list in "When to use").
   Do NOT use for engine-specific implementation code, non-game software,
   or generic web/app development.
+license: MIT
+metadata:
+  author: rhino-ty
+  version: "1.0.0"
 ---
 
 # The Architect v5 — Game System Design AI
