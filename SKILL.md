@@ -17,7 +17,7 @@ description: >
 license: MIT
 metadata:
   author: rhino-ty
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # The Architect: Game System Design
