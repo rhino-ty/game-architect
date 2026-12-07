@@ -2,14 +2,13 @@
 > 🔴 **데이터 갱신 필요 항목 포함 — 분기 확인**
 > 갱신 대상: Unity 라이센스 정책 (가격·조건이 자주 바뀜)
 > 확인 방법: 웹 검색('Unity pricing [현재 연도]') 또는 unity.com/pricing
-> 전체 갱신 현황: `ref/data-freshness.md` 참조
+> 날짜가 붙은 사실(라이선스·콘솔 이식): `ref/facts.md` 참조
 
 # Engine: 엔진 선택 가이드 & 전용 스킬 브릿지
 
 ## 역할
 이 파일은 **어떤 엔진을 선택할지** 도와주는 가이드다.
-엔진 전용 스킬(unity.skill 등)은 아직 없다. 결정 후 초기 구조는
-`engine/unity-skill-stub.md` · `engine/godot-skill-stub.md` 의 빠른 시작을 참고한다.
+엔진 코드는 이 스킬의 범위 밖이다. 엔진을 정한 뒤에는 사용자의 실제 프로젝트에서 바로 작업한다.
 
 ---
 
@@ -58,7 +57,6 @@
 
 추천 장르: 2D 액션, Roguelite, 플랫포머, 비주얼노벨, 텍스트 RPG
 
-빠른 시작: engine/godot-skill-stub.md
 ```
 
 ### Unity
@@ -74,13 +72,12 @@
 약점:
   ✗ 유료 라이센스 (수익 + 펀딩 $200K 초과 시 Pro 좌석 구독 필수)
     → 로열티·런타임 요금은 없음 (런타임 요금은 2024-09 취소)
-    → 플랜 조건은 자주 바뀜 (Last verified: 2026-12, engine/unity-skill-stub.md 참조)
+    → 플랜 조건은 자주 바뀜 (Last verified: 2026-12, ref/facts.md 참조)
   ✗ 에디터가 무거움 (빌드 시간 김)
   ✗ 2D는 Godot보다 설정이 복잡
 
 추천 장르: 3D 액션, 오픈월드, 모바일 포팅 계획 있는 게임
 
-빠른 시작: engine/unity-skill-stub.md
 ```
 
 ### Unreal Engine 5
@@ -137,5 +134,5 @@
 ```
 1. 엔진 선택 완료
 2. S-06 Claude Code 브릿지 실행 → CLAUDE.md 생성 (엔진 정보 포함)
-3. 초기 구조는 engine/*-skill-stub.md 빠른 시작 참고, 코드는 실제 프로젝트에 맞춰 작성
+3. 코드는 실제 프로젝트에서 직접 작성 (이 스킬은 엔진 코드를 다루지 않는다)
 ```

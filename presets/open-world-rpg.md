@@ -46,8 +46,8 @@
 ```python
 # 오픈월드 RPG 레벨 스탯 공식 (50레벨 기준)
 def player_stat(level, base=100, growth=0.08):
-    """지수 성장 - 레벨당 +8% 복리 (50레벨 ≈ 47배). 후반을 완만하게 하려면 S커브 사용:
-    skills/numeric-simulation.md §2"""
+    """지수 성장 - 레벨당 +8% 복리 (50레벨 ≈ 47배). 후반을 완만하게 하려면 S커브를 쓴다.
+    TTK가 레벨에 따라 어떻게 변하는지는 scripts/ttk.py 로 확인"""
     return base * (1 + growth) ** level
 
 def enemy_scaling(player_level, zone_level, elite=False):
