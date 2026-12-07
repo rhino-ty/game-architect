@@ -7,7 +7,7 @@
 # unity.skill 설치 가이드
 
 ## 이 파일의 역할
-`game-designer` 스킬에서 Unity 관련 코드 작업은 여기로 위임된다.
+`game-architect` 스킬에서 Unity 관련 코드 작업은 여기로 위임된다.
 향후 `unity.skill` 전용 스킬 생성 시 기준 구조 명세.
 
 ---

@@ -1,7 +1,7 @@
 # Preset: 텍스트 RPG / 비주얼노벨 (Visual Novel / Text-Based RPG)
 
 ## 레퍼런스
-Disco Elysium, 오리와, 페이트 시리즈, Doki Doki Literature Club, 80 Days,
+Disco Elysium, 페이트 시리즈, Doki Doki Literature Club, 80 Days,
 AI: The Somnium Files, Ace Attorney, Undertale (텍스트+경량 액션)
 
 ## 장르 정의
@@ -20,11 +20,11 @@ AI: The Somnium Files, Ace Attorney, Undertale (텍스트+경량 액션)
   
 텍스트 어드벤처:
   텍스트만으로 세계를 묘사, 조사/이동/대화
-  예) 80 Days, 파슬리
+  예) 80 Days, Zork
   
 텍스트 RPG (하이브리드):
   텍스트 기반 + 경량 전투/스탯 시스템
-  예) Disco Elysium, Undertale, Zork
+  예) Disco Elysium, Undertale
   
 대화 RPG:
   대화가 곧 전투, 스킬 체크가 핵심
