@@ -183,7 +183,9 @@ SEO 최적화:
   - 무료 데모 배포 기간
   - Steam이 직접 노출 지원
   - 참가 조건: 출시 전 게임 + 데모 빌드
-  - 연 2회 (2월, 6월 대략)
+  - 보통 연 3회 (2월·6월·10월). 단 2027년 2월 회차는 Valve가 취소했고
+    다음 회차는 2027-06-14~21 (Last verified: 2026-12)
+  - 일정·등록 마감은 partner.steamgames.com/doc/marketing/upcoming_events 에서 확인
   - 참가만 해도 위시리스트 수천 개 가능
 
 2순위: Game Awards 시즌 (11~12월)

@@ -37,9 +37,9 @@
 ### Steam Next Fest 일정
 ```
 위치: skills/indie-marketing.md
-내용: Next Fest 개최 시기 (연 2회, 대략 2월·6월)
-갱신 방법: store.steampowered.com/sale/nextfest 에서 공식 일정 확인
-주의: Valve가 일정을 변경한 사례 있음
+내용: Next Fest 개최 시기 (보통 연 3회, 2월·6월·10월)
+갱신 방법: partner.steamgames.com/doc/marketing/upcoming_events 에서 공식 일정·등록 마감 확인
+주의: Valve가 일정을 바꾸거나 취소한 사례 있음 (2027년 2월 회차 취소. Last verified: 2026-12)
 ```
 
 ---
