@@ -67,23 +67,28 @@ control_curve  = {1:0, 2:4, 3:6, 4:8, 5:6, 6:6, 7:4, 'draw':6}
 import random
 from collections import Counter
 
-def open_packs(n_packs, rates={'일반':0.70,'희귀':0.20,'에픽':0.08,'전설':0.02}):
+def open_packs(n_packs, rates={'일반':0.70,'희귀':0.20,'에픽':0.08,'전설':0.02}, pity_packs=40):
+    """천장은 '팩' 단위: 전설 없이 pity_packs 번째 팩을 열면 마지막 장을 전설로 보장.
+    자연 전설이 나오면 카운터 리셋."""
     results = Counter()
-    pity = 0
+    packs_without_legend = 0
     for _ in range(n_packs):
+        pack = []
         for _ in range(5):  # 팩당 5장
-            pity += 1
-            if pity >= 40:
-                results['전설'] += 1
-                pity = 0
-                continue
             roll = random.random()
             cumulative = 0
             for rarity, rate in rates.items():
                 cumulative += rate
                 if roll < cumulative:
-                    results[rarity] += 1
+                    pack.append(rarity)
                     break
+        packs_without_legend += 1
+        if '전설' in pack:
+            packs_without_legend = 0
+        elif packs_without_legend >= pity_packs:
+            pack[-1] = '전설'
+            packs_without_legend = 0
+        results.update(pack)
     return dict(results)
 
 result = open_packs(100)

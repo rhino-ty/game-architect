@@ -46,8 +46,8 @@
 ```python
 # 오픈월드 RPG 레벨 스탯 공식 (50레벨 기준)
 def player_stat(level, base=100, growth=0.08):
-    """S커브 기반 성장 - 초반 빠름, 후반 완만"""
-    import math
+    """지수 성장 - 레벨당 +8% 복리 (50레벨 ≈ 47배). 후반을 완만하게 하려면 S커브 사용:
+    skills/numeric-simulation.md §2"""
     return base * (1 + growth) ** level
 
 def enemy_scaling(player_level, zone_level, elite=False):
@@ -56,7 +56,9 @@ def enemy_scaling(player_level, zone_level, elite=False):
     플레이어가 zone_level + 5 이상이면 약한 적, -5 이하면 강함
     """
     level_diff = player_level - zone_level
-    multiplier = 1.0 / (1 + 0.1 * level_diff)  # 레벨 차이 완화
+    # 지수형이라 어떤 레벨 차이에서도 0으로 나누거나 음수 HP가 되지 않는다
+    # (1 / (1 + 0.1 × diff) 는 diff = -10 에서 0 나눗셈, 그 아래로는 음수 HP)
+    multiplier = 0.9 ** level_diff  # 레벨 1 차이당 약 10%
     base_hp = 500 * (1.15 ** zone_level)
     return base_hp * multiplier * (2.5 if elite else 1.0)
 ```

@@ -118,11 +118,11 @@ musopen.org       — 클래식 음악 (저작권 만료)
   Git LFS (Large File Storage) — GitHub Free 저장 10 GiB + 월 대역폭 10 GiB (Last verified: 2026-12)
   또는 별도 클라우드 (Google Drive, Dropbox)
 
-Godot 프로젝트 Git 설정:
+Godot 4 프로젝트 Git 설정:
   .gitignore에 반드시 포함:
-    .import/
-    export_presets.cfg
-    *.translation
+    .godot/              # Godot 4 캐시 (Godot 3 의 .import/ 를 대체)
+  선택:
+    export_presets.cfg   # 내보내기 설정에 키·경로가 들어 있으면 제외
 
 Unity 프로젝트 Git 설정:
   .gitignore에 반드시 포함:

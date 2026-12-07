@@ -18,7 +18,7 @@ DMG = ATK - DEF
 # 2. 비율형 (방어력이 퍼센트로 작동)
 DMG = ATK × (1 - DEF_RATE)   # DEF_RATE: 0~0.75
 
-# 3. 분모형 (WoW 스타일, 극단값 완화)
+# 3. 분모형 (ATK²/(ATK+DEF), 극단값 완화. 방어력이 0이 되지 않는 한 DMG > 0)
 DMG = ATK × (ATK / (ATK + DEF))
 
 # 4. 로그형 (매우 안정적, 후반 방어력 인플레 방지)
@@ -139,19 +139,20 @@ Sink   = 일일 총 재화 소비량
 ## 5. 리텐션 수학
 
 ### Day N 리텐션 예측 모델
+실측 리텐션은 지수가 아니라 거듭제곱(power-law) 곡선에 가깝다. 지수 모델(D1 × r^(n-1))은
+D1 40%·r 0.85 에서 D30 0.4% 를 내 실제(수 %)를 한 자릿수 이상 과소 추정한다.
 ```python
-def retention_curve(day1, decay_rate=0.85):
-    """
-    day1: Day 1 리텐션 (예: 0.40)
-    decay_rate: 일별 유지율 (0.80~0.90 권장)
-    """
-    curve = {}
-    for day in [1, 3, 7, 14, 30, 60, 90]:
-        curve[f'D{day}'] = round(day1 * (decay_rate ** (day - 1)) * 100, 1)
-    return curve
+import math
 
-# 예: D1=40%, 감소율 85%
-print(retention_curve(0.40, 0.85))
+def retention_curve(day1, day7):
+    """
+    D(n) = D1 × n^(-b). D1·D7 두 점으로 b를 맞춘다 (자기 게임 실측값이나 장르 벤치마크).
+    """
+    b = math.log(day1 / day7) / math.log(7)
+    return {f'D{d}': round(day1 * d ** (-b) * 100, 1) for d in [1, 3, 7, 14, 30, 60, 90]}
+
+# 예: D1=40%, D7=15%  →  D30 ≈ 7%
+print(retention_curve(0.40, 0.15))
 ```
 
 ### LTV (생애 가치) 계산

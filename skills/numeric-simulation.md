@@ -34,7 +34,7 @@ DPS = (기본공격 × 공격횟수/초) + (스킬데미지 / 스킬쿨타임)
 | S커브 | `Stat = Max / (1 + e^(-k(Level-mid)))` | 초반·후반 완만, 중반 가파름 |
 | 로그 | `Stat = Base + k × ln(Level)` | 초반 빠른 성장 후 수렴 |
 
-**Python — 4가지 성장 곡선 비교:**
+**Python — 4가지 성장 곡선 비교:** (`pip install numpy matplotlib` 필요)
 ```python
 import numpy as np
 import matplotlib.pyplot as plt
@@ -69,8 +69,11 @@ E[뽑기 수] = 1 / p
 E[비용] = E[뽑기 수] × 1회당 비용
 ```
 
-**Pity System (천장 보정):**
+**Pity System (천장 보정):** (표준 라이브러리만 사용)
 ```python
+import random
+import statistics
+
 def simulate_gacha(base_rate, pity_start, pity_cap, trials=100_000):
     """
     base_rate: 기본 확률 (예: 0.006 = 0.6%)
@@ -85,14 +88,15 @@ def simulate_gacha(base_rate, pity_start, pity_cap, trials=100_000):
             if count > pity_start:
                 # 선형 증가: 천장까지 확률 점진적 상승
                 rate = base_rate + (1.0 - base_rate) * (count - pity_start) / (pity_cap - pity_start)
-            if np.random.random() < rate or count >= pity_cap:
+            if random.random() < rate or count >= pity_cap:
                 results.append(count)
                 break
+    q = statistics.quantiles(results, n=100)  # q[k-1] = k번째 백분위수
     return {
-        'mean': np.mean(results),
-        'median': np.median(results),
-        'p90': np.percentile(results, 90),
-        'p99': np.percentile(results, 99),
+        'mean': round(statistics.mean(results), 1),
+        'median': statistics.median(results),
+        'p90': q[89],
+        'p99': q[98],
     }
 
 # 사용 예 (원신 스타일)
