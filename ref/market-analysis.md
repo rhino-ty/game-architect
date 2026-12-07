@@ -106,7 +106,7 @@
 ```
 # 매출 순위
 "[장르] 모바일 게임 매출 순위 [연도]"
-"App Annie [장르] top grossing [year]"
+"Sensor Tower [장르] top grossing [year]"   # App Annie → data.ai → 2024-03 Sensor Tower에 인수
 
 # 유저 반응
 "[게임명] 리뷰 스팀" OR "[게임명] 커뮤니티 불만"

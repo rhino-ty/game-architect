@@ -40,7 +40,7 @@
 | Inkscape | 무료 | 벡터 그래픽, UI 에셋 제작 |
 | Krita | 무료 | 디지털 페인팅, 컨셉아트 |
 | GIMP | 무료 | 이미지 편집, 텍스처 작업 |
-| Affinity Designer 2 | $69.99 (1회성) | Adobe 대안, 성능 좋음 |
+| Affinity (Canva) | 무료 (Canva 계정 필요, Last verified: 2026-12) | Adobe 대안. 2025-10 Designer·Photo·Publisher를 무료 단일 앱으로 통합 |
 
 ### 3D
 | 도구 | 가격 | 추천 이유 |
@@ -87,8 +87,8 @@
 ### 오디오 미들웨어
 | 도구 | 가격 | 추천 이유 |
 |------|------|---------|
-| FMOD Studio | 무료 (수익 $200K 이하) | 적응형 음악, Unity/Godot 통합 |
-| Wwise | 무료 (인디 티어) | AAA 표준, 복잡하지만 강력 |
+| FMOD Studio | 무료 (연 매출 $200K 미만 + 개발 예산 $600K 미만, Last verified: 2026-12) | 적응형 음악, Unity/Godot 통합 |
+| Wwise | 무료 (Indie: 제작 예산 $250K 이하, 에셋 수 제한 없음, Last verified: 2026-12) | AAA 표준, 복잡하지만 강력 |
 
 ### 무료 오디오 소스
 ```
@@ -115,7 +115,7 @@ musopen.org       — 클래식 음악 (저작권 만료)
 ### 에셋 버전 관리
 ```
 이미지/오디오 등 바이너리 파일:
-  Git LFS (Large File Storage) — GitHub 무료 1GB
+  Git LFS (Large File Storage) — GitHub Free 저장 10 GiB + 월 대역폭 10 GiB (Last verified: 2026-12)
   또는 별도 클라우드 (Google Drive, Dropbox)
 
 Godot 프로젝트 Git 설정:

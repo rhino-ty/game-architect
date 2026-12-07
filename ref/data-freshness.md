@@ -74,7 +74,7 @@
 ### FMOD·Wwise 무료 티어 조건
 ```
 위치: ref/dev-tools.md, skills/audio-design.md
-현재: FMOD 수익 $200K 이하 무료, Wwise 인디 티어 무료
+현재: FMOD 연 매출 $200K 미만 + 예산 $600K 미만 무료, Wwise Indie 예산 $250K 이하 무료 (Last verified: 2026-12)
 갱신 방법:
   fmod.com/licensing
   audiokinetic.com/pricing
