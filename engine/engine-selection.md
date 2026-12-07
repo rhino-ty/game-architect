@@ -8,9 +8,8 @@
 
 ## 역할
 이 파일은 **어떤 엔진을 선택할지** 도와주는 가이드다.
-엔진을 결정했다면, 해당 **전용 스킬**을 설치해서 사용한다.
-
-실제 코드/아키텍처 패턴은 이 스킬이 아닌 전용 스킬에서 다룬다.
+엔진 전용 스킬(unity.skill 등)은 아직 없다. 결정 후 초기 구조는
+`engine/unity-skill-stub.md` · `engine/godot-skill-stub.md` 의 빠른 시작을 참고한다.
 
 ---
 
@@ -59,7 +58,7 @@
 
 추천 장르: 2D 액션, Roguelite, 플랫포머, 비주얼노벨, 텍스트 RPG
 
-전용 스킬: godot.skill (별도 설치 필요)
+빠른 시작: engine/godot-skill-stub.md
 ```
 
 ### Unity
@@ -81,7 +80,7 @@
 
 추천 장르: 3D 액션, 오픈월드, 모바일 포팅 계획 있는 게임
 
-전용 스킬: unity.skill (별도 설치 필요)
+빠른 시작: engine/unity-skill-stub.md
 ```
 
 ### Unreal Engine 5
@@ -101,7 +100,6 @@
 추천 장르: AA급 3D 액션/FPS, 그래픽이 경쟁력인 게임
 1인 개발 권장도: ★★☆☆☆
 
-전용 스킬: unreal.skill (별도 설치 필요, 향후)
 ```
 
 ---
@@ -114,7 +112,6 @@
 언어: GDScript (또는 C#)
 그래픽: 픽셀아트 / 2D 벡터 → AI 생성 가능
 스코프: 솔로 12~24개월 현실적
-전용 스킬: godot.skill 설치
 ```
 
 ### 조합 B: 3D 액션 / 오픈월드 RPG
@@ -123,7 +120,6 @@
 언어: C#
 그래픽: 로우폴리 3D + 아트 스타일로 승부
 스코프: 솔로 18~36개월 (스코프 엄격히 제한)
-전용 스킬: unity.skill 설치
 ```
 
 ### 조합 C: 1인 최소 비용, Steam 빠른 출시
@@ -132,7 +128,6 @@
 장르: Roguelite, 덱빌딩, 2D 플랫포머
 이유: 가장 빠른 이터레이션, 무료, 커뮤니티 좋음
 목표: 6~18개월 내 얼리 액세스
-전용 스킬: godot.skill 설치
 ```
 
 ---
@@ -141,49 +136,6 @@
 
 ```
 1. 엔진 선택 완료
-      ↓
-2. 전용 엔진 스킬 설치
-   - Godot 4:  godot.skill
-   - Unity:    unity.skill
-   - Unreal:   unreal.skill (향후)
-      ↓
-3. S-06 Claude Code 브릿지 실행
-   → CLAUDE.md 생성 (엔진 정보 포함)
-      ↓
-4. 전용 스킬 내 스켈레톤 코드로 개발 시작
+2. S-06 Claude Code 브릿지 실행 → CLAUDE.md 생성 (엔진 정보 포함)
+3. 초기 구조는 engine/*-skill-stub.md 빠른 시작 참고, 코드는 실제 프로젝트에 맞춰 작성
 ```
-
----
-
-## 엔진 전용 스킬에서 다룰 내용
-
-각 `engine.skill`은 아래를 포함한다:
-
-```
-[엔진명].skill
-├── SKILL.md
-│   ├── 프로젝트 초기 세팅 절차
-│   ├── 디렉토리 구조 컨벤션
-│   └── Claude Code 작업 시 주의사항
-├── patterns/
-│   ├── player-controller.[cs/gd]   ← 즉시 사용 가능
-│   ├── combat-system.[cs/gd]
-│   ├── enemy-ai.[cs/gd]
-│   ├── dialogue-system.[cs/gd]
-│   ├── save-system.[cs/gd]
-│   └── ui-framework.[cs/gd]
-├── architecture/
-│   ├── scene-structure.md
-│   ├── data-management.md       ← ScriptableObject vs JSON 등
-│   └── performance-guide.md
-└── recipes/
-    ├── roguelite-setup.md
-    ├── dialogue-tree-setup.md
-    └── steam-integration.md
-```
-
----
-
-> ⚠️ 이 파일(`engine/engine-selection.md`)에는 실제 코드가 없다.
-> 코드는 전용 엔진 스킬에서만 다룬다.
-> 엔진 결정 전에는 이 파일로 선택 지원, 결정 후에는 전용 스킬로 핸드오프.
