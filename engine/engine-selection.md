@@ -1,7 +1,7 @@
 <!-- DATA_FRESHNESS -->
 > 🔴 **데이터 갱신 필요 항목 포함 — 분기 확인**
 > 갱신 대상: Unity 라이센스 정책 (가격·조건이 자주 바뀜)
-> 확인 방법: web_search('Unity pricing 2025') 또는 unity.com/pricing
+> 확인 방법: 웹 검색('Unity pricing 2025') 또는 unity.com/pricing
 > 전체 갱신 현황: `ref/data-freshness.md` 참조
 
 # Engine: 엔진 선택 가이드 & 전용 스킬 브릿지

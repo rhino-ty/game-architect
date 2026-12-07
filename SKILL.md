@@ -217,5 +217,8 @@ Rarely changes (theory · formulas · principles):
   → `ref/game-formulas.md`
   → Genre design principles (`presets/*.md` core loops, edge cases)
 
-**Note for Claude Code / agents**: before using any number tagged 🔴 / 🟠,
-verify with `web_search` for the latest figures, or ask the user to confirm.
+**Note for agents**: before using any number tagged 🔴 / 🟠, verify the
+latest figures with whatever web tool your runtime provides (in Claude Code:
+`WebSearch` to find sources, `WebFetch` to read an official page), or ask the
+user to confirm if no web tool is available. Reference files write example
+queries as `웹 검색("...")`; that is a query, not a tool name.

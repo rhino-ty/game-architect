@@ -3,6 +3,10 @@
 이 파일은 스킬 내 시간에 민감한 데이터의 위치와 갱신 주기를 추적한다.
 스킬을 사용하기 전, 또는 주기적으로 이 파일을 확인하고 해당 항목을 갱신할 것.
 
+> 「웹 검색("...")」 표기는 특정 도구 이름이 아니라 쿼리 예시다. 실행 환경의 웹 검색 도구로
+> 돌린다 (Claude Code: `WebSearch`, 공식 페이지를 직접 읽을 때는 `WebFetch`).
+> 웹 도구가 없는 환경이면 사용자에게 최신 수치 확인을 요청한다.
+
 마지막 전체 검토일: 2025년 (v7 기준)
 
 ---
@@ -14,7 +18,7 @@
 위치: engine/engine-selection.md, engine/unity-skill-stub.md, ref/dev-tools.md
 내용: Personal Plan 조건, 수익 상한선, 런타임 요금 여부
 변동 이력: 2023년 런타임 요금 발표 후 커뮤니티 반발로 철회, 이후 계속 변경
-갱신 방법: web_search("Unity pricing 2025") 또는 unity.com/pricing 직접 확인
+갱신 방법: 웹 검색("Unity pricing 2025") 또는 unity.com/pricing 직접 확인
 ```
 
 ### AI 생성 도구 가격·라이센스
@@ -46,7 +50,7 @@
 위치: ref/steam-market.md (위시리스트 목표치 섹션)
 현재 수치: 첫 달 전환율 중앙값 ~27%, 첫 주 0.15x (25,000+ 위시리스트 기준)
 출처: GameDiscoverCo 2024-2025 연구
-갱신 방법: web_search("Steam wishlist conversion rate 2025 GameDiscoverCo")
+갱신 방법: 웹 검색("Steam wishlist conversion rate 2025 GameDiscoverCo")
 ```
 
 ### Steam 수수료 구조
@@ -80,7 +84,7 @@
 위치: ref/market-analysis.md
 현재 수치: 글로벌 ~$100B, 한국 ~$6B, ARPU $1.5~$25/월
 변동 주기: 연 1회 (시장조사 기관 연간 보고서 기준)
-갱신 방법: web_search("mobile game market size 2025") 또는
+갱신 방법: 웹 검색("mobile game market size 2025") 또는
            Newzoo, Sensor Tower 보고서
 ```
 
@@ -89,7 +93,7 @@
 위치: ref/steam-market.md, 각 presets/*.md (Steam BM 섹션)
 내용: 인디 게임 권장 가격대, DLC 가격 기준
 변동 주기: 인플레이션에 따라 서서히 변화
-갱신 방법: web_search("indie game steam price 2025") +
+갱신 방법: 웹 검색("indie game steam price 2025") +
            SteamDB에서 유사 장르 게임 가격 직접 확인
 ```
 

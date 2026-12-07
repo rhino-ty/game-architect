@@ -1,12 +1,12 @@
 <!-- DATA_FRESHNESS -->
 > 🟠 **데이터 갱신 필요 항목 포함 — 연 1~2회 확인**
 > 갱신 대상: Steam 위시리스트 전환율, 가격대 벤치마크, 인디 성과 통계
-> 확인 방법: web_search('Steam wishlist conversion rate 2025 GameDiscoverCo')
+> 확인 방법: 웹 검색('Steam wishlist conversion rate 2025 GameDiscoverCo')
 > 전체 갱신 현황: `ref/data-freshness.md` 참조
 
 # Ref: Steam & 글로벌 콘솔 시장 데이터
 
-> ⚠️ 수치는 2024년 기준 추정치. 최신 데이터 필요 시 web_search 병행.
+> ⚠️ 수치는 2024년 기준 추정치. 최신 데이터 필요 시 웹 검색 병행.
 > 모바일 데이터는 ref/market-analysis.md (모바일 버전) 참조.
 
 ---
